@@ -461,17 +461,12 @@ The type(s) of update note blocks emit when changing state.
 ***
 
 ### peacefulMonsterSpawning
-Hostile mobs can passively spawn in peaceful mode.
-`true` entirely matches easy mode behavior.
-`below_surface` ensures that there is always a roof above the spawning location of a mob.
-`below_sea` ensures that the spawning location of the mob is below y = 63.
-`unnatural` removes the capability for natural and chunk generation spawns.
+Hostile mobs can passively spawn in peaceful mode. For more information, [click here](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Using-peacefulMonsterSpawning)!
 * Type: `PeacefulMonstersMode`
 * Default value: `false`
 * Suggested options: `false`, `true`, `below_surface`, `below_sea`, `unnatural`
 * Categories: `SURVIVAL`, `EXPERIMENTAL`, [`DOORMAT`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#doormat)
 * Additional notes:
-  * `below_surface` utilises the `MOTION_BLOCKING_NO_LEAVES` heightmap algorithm.
   * Due to how baked-in the peaceful mob system is, this rule modifies a <strong>LOT</strong> of classes. If I've missed something, report it to me via the Github issues page.
 ***
 
@@ -583,8 +578,7 @@ Powering barrels with redstone forces them open.
 ***
 
 ### renewableCobwebs
-Cave spider spawners can generate cobwebs each spawn cycle.
-For more information, read [the dedicated wiki page](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Using-renewableCobwebs).
+Cave spider spawners can generate cobwebs each spawn cycle. For more information, [click here](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Using-renewableCobwebs)!
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
