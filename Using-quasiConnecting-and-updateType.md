@@ -2,7 +2,7 @@ This mod is admittedly rather bloated with [quasiConnectivity](https://github.co
 ***
 
 ### Block Updates and Budding
-Every time a block is placed, destroyed or replaced, it sends out little messages called "block updates", "neighbour-change updates" or "neighbour updates", to tell the blocks next to it how to react. For example, every time you flick a lever to power a redstone lamp via a redstone wire, you're sending these messages to the redstone dust, and then the redstone dust is sending messages to each next wire in the sequence until it reaches the lamp. The lamp only turns on because the redstone dust told it to, otherwise its own code to determine what "being powered" means just simply never gets run.
+Every time a block is placed, destroyed or replaced, it sends out little messages called "block updates", "neighbour-change updates" or "neighbour updates", to tell the blocks next to it how to react. For example, every time you flick a lever to power a redstone lamp via a redstone wire, you're sending updates to the redstone dust, which is sending updates to each next wire in the sequence until it reaches the lamp. The lamp only turns on because the redstone dust told it to, otherwise its own code to determine what "being powered" means just simply never gets run.
 
 ![](https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/e0ecbef2-f6d9-46a2-a1a8-cd371d68cdfc)
 > A lever connected to a lamp via a redstone dust wire.
