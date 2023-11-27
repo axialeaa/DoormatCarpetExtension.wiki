@@ -7,7 +7,7 @@ Every time a block is placed, destroyed or replaced, it sends out little message
 ![](https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/e0ecbef2-f6d9-46a2-a1a8-cd371d68cdfc)
 > A lever connected to a lamp via a redstone dust wire.
 
-This is by no exaggeration one-hundredfold more efficient than making the component itself check when it's being powered, because those checks will need to happen every gametick (1/20 of a second). Otherwise, how would it know when the lever is flicked? It could happen at any time.
+This is significantly more efficient than making the component itself check when it's being powered, because those checks will need to happen every gametick (1/20 of a second). Otherwise, how would it know when the lever is flicked? It could happen at any time.
 
 This method does, however, lead to some interesting quirks which you've probably encountered, either by mistake or on purpose. If, for whatever reason, a block change that was supposed to be reacted to by a neighbouring block just never gave the update, the neighbour is unstable and left to receive a new update before it reacts to this change. In this state, the block update can come from something totally unrelated, like leaves decaying, a block being broken or a note block plonking.
 
