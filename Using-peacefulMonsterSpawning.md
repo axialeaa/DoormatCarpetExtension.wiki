@@ -24,9 +24,9 @@ Due to the no leaves specification, they will not spawn in forests.
 In vanilla Minecraft, the sea level is at y = 63. Choosing `below_sea` makes sure all monsters spawn beneath this y value, restricting them to primarily totally underground areas, with the exception of drowned zombies and anything spawned via structures, spawners or player instigation.
 ***
 
-### Unnatural and SpawnReasons
-SpawnReasons are in-game methods to store the ways in which mobs may spawn into the world, distinguishing spawn eggs from radial spawns, for example:
-* `NATURAL` is the most common SpawnReason, and is the type used by raiders, phantoms, cats in villages and anything that spawns from the r128 sphere around the player.
+### Unnatural and Spawn Types
+Spawn types are in-game fields to control the ways in which mobs may spawn into the world, distinguishing spawn eggs from breeding, for example:
+* `NATURAL` is the most common spawn type, and is the type used by raiders, phantoms, cats in villages and anything that spawns from the r128 sphere around the player.
 * `CHUNK_GENERATION` is for mobs that generate as part of the world itself, so that it doesn't feel underpopulated when you start up.
 * `SPAWNER` is for mobs that spawn from monster spawners.
 * `STRUCTURE` is for mobs that spawn inside structure bounding boxes. It is also the type used by pillager patrols and zombified piglins that spawn inside nether portals.
@@ -44,4 +44,4 @@ SpawnReasons are in-game methods to store the ways in which mobs may spawn into 
 * `PATROL` is exclusively used for pillager patrols.
 * `TRIAL_SPAWNER` is the type used by mobs that spawn from trial spawners.
 
-Choosing `unnatural` makes sure all monsters that spawn do so from SpawnReasons excluding `NATURAL` and `CHUNK_GENERATION`. This allows you to beat the game, since the only bottleneck for doing so in vanilla peaceful mode is the gathering of blaze rods.
+Choosing `unnatural` makes sure all monsters that spawn do so from spawn types excluding `NATURAL` and `CHUNK_GENERATION`. This still allows you to beat the game, since the only bottleneck for doing so in vanilla peaceful mode is the gathering of blaze rods.
