@@ -1,4 +1,4 @@
-This is the full list of Doormat's exclusive rule categories which can be used to filter `/carpet list`!
+These are Doormat's exclusive rule categories which can be used to filter `/carpet list`.
 ***
 
 ### doormat
