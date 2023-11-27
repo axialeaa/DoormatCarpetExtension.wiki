@@ -26,6 +26,9 @@ Beacons with their secondary effect set to regeneration can heal nearby tamed mo
 * Categories: `SURVIVAL`, `DOORMAT`
 
 ## barrelItemDumping
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/98f909ca-8ce9-44bb-9104-2610c0c5941b" align="right" width="400"/>
+
 Barrels facing down will eject all of their contained items when opened.
 * Type: `Boolean`
 * Default value: `false`
@@ -526,6 +529,9 @@ Blocks can be placed by aiming in front of the block you're standing on, like in
 * Categories: `CLIENT`, `PARITY`, `DOORMAT`
 
 ## redstoneOpensBarrels
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/38cc2c5f-8ccb-4e58-8544-0ab649293d41" align="right" width="400"/>
+
 Powering barrels with redstone forces them open.
 * Type: `Boolean`
 * Default value: `false`
@@ -563,15 +569,16 @@ Spore blossoms generate underneath fertilized moss blocks.
 * Categories: `FEATURE`, `DOORMAT`
 
 ## softInversion
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/ff391667-b51b-4c60-9d96-bea10b20f1da" align="right" width="400"/>
+
 Redstone torches placed on the sides of pistons deactivate when the piston extends, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `PARITY`, `DOORMAT`
 * Additional notes:
-  * This hasn't reached total parity yet. For example, Bedrock Edition's implementation treats pistons as solid blocks in this instance, powering the torch when the piston is powered, not when it extends.
-  * Due to the differences in Java Edition's neighbor update system, such an implementation would cause the torches to become budded if the piston was powered and couldn't extend (the thing that gives neighbor updates).
-  * I opted for this method, which should stay true to Java's quirks as the real soft inversion does to Bedrock's. :)
+  * This hasn't reached total parity yet. For example, Bedrock Edition's implementation treats pistons as solid blocks in this instance, powering the torch when the piston is powered, not when it extends. Due to the differences in Java Edition's neighbor update system, such an implementation would cause the torches to become budded if the piston was powered and couldn't extend (the thing that gives neighbor updates). I opted for this method, which should stay true to Java's quirks as the real soft inversion does to Bedrock's. :)
 
 ## solidEntityCollision
 Living entities can be collided with like boats.
