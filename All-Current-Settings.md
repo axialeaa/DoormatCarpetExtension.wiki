@@ -690,7 +690,7 @@ The number of times a redstone torch can flicker in the designated timespan befo
 ***
 
 ### torchBurnoutTime
-If a redstone torch exceeds the maximum number of flickers during this timespan, it will burn out.
+The maximum length of time in ticks a torch has to reach its flicker count, before burning out.
 40 is the value that matches Bedrock Edition's behavior.
 * Type: `Integer`
 * Default value: `60`
