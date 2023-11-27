@@ -1,5 +1,9 @@
 These are all the rules currently available in Doormat. Like any other [Carpet](https://github.com/gnembon/fabric-carpet) extension and Carpet itself, you can configure these settings via `/carpet`, and list them via `/carpet list`.
+
 ## accurateAzaleaLeafDistribution
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/8f335575-2da1-4cf3-87be-c936e537e424" align="right" width="400"/>
+
 The distribution of azalea leaf types matches the azalea bush the tree is grown from.
 These features are controlled through `doormat/worldgen/configured_feature/azalea_tree_many_flowers.json` and `azalea_tree_no_flowers.json` respectively.
 * Type: `Boolean`
@@ -141,6 +145,7 @@ Compacts the tooltips of armor trims to a single line.
 * Categories: `CLIENT`, `TOOLTIP`, `DOORMAT`
 
 ## comparatorsReadThroughChains
+
 Comparators can read through chains, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
@@ -155,6 +160,9 @@ Comparators can read through dirt paths, like in Bedrock Edition.
 * Categories: `FEATURE`, `PARITY`, `DOORMAT`
 
 ## comparatorsReadThroughPistons
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/ae9bfd01-22bb-42f9-9ac6-c77061d36b93" align="right" width="400"/>
+
 Comparators can read through pistons, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
@@ -169,6 +177,9 @@ Items can be inserted into composters from all 6 sides instead of just the top, 
 * Categories: `FEATURE`, `DOORMAT`
 
 ## consistentExplosionImmunity
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/b444fbbf-a4d2-405f-bb18-5761f15d7373" align="right" width="400"/>
+
 Explosion-immune blocks also apply this property to their dropped item counterparts.
 Though marked as "Works As Intended", this rule technically fixes this bug: https://bugs.mojang.com/browse/MC-212764
 * Type: `Boolean`
@@ -345,6 +356,9 @@ Comparators measure how much of the music disc has been played by the jukebox, i
 * Categories: `FEATURE`, `DOORMAT`
 
 ## lampQuasiConnecting
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/a55c9cd7-8349-4c0a-ae52-ed03e309a6d3" align="right" width="400"/>
+
 Whether redstone lamps can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
@@ -359,6 +373,9 @@ The type(s) of update redstone lamps emit when changing state.
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
 
 ## leavesNoCollision
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/de7db87a-3d70-424a-857d-e49aa57f4fb0" align="right" width="400"/>
+
 Disables the tangibility of leaves, making it easier to traverse areas with lots of trees.
 * Type: `Boolean`
 * Default value: `false`
@@ -376,6 +393,9 @@ Underwater max speed will always be half of this number.
   * Must be a non-negative number
 
 ## mossSpreadToCobblestone
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/360925e4-ff5c-40e2-9746-39dbbd6a4e88" align="right" width="400"/>
+
 Moss can convert nearby cobblestone to mossy cobblestone when fertilized.
 This feature is controlled through `doormat/worldgen/configured_feature/mossy_cobblestone_patch.json`.
 * Type: `Boolean`
@@ -526,6 +546,9 @@ The more supporting faces, the more likely the cobweb is to generate.
   * This makes me super happy to show you. This feature had a lot of planning and testing put behind it, and it measured my expertise in a really fascinating way. I really hope you enjoy <3
 
 ## renewableGildedBlackstone
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/34b79174-8429-4c6c-abda-d49f075ac1b2" align="right" width="400"/>
+
 Blackstone adjacent to underwater magma blocks slowly becomes gilded over time.
 * Type: `Boolean`
 * Default value: `false`
@@ -588,6 +611,9 @@ Whether structure blocks can be quasi-powered.
 * Categories: `FEATURE`, `QC`, `DOORMAT`
 
 ## thornyRoseBush
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/bb3fc5ed-61b6-42f0-bce9-98ae8dcf202e" align="right" width="400"/>
+
 Similarly to sweet berry bushes, rose bushes deal damage when you walk inside them.
 This even has a unique death message!
 * Type: `Boolean`
@@ -647,3 +673,13 @@ Sheep activate trial spawners instead of players.
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `CREATIVE`, `DOORMAT`
+
+## zoglinsSpawnInPortals
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/c70383ac-564a-4ede-b27f-40906d5e3f60" align="right" width="400"/>
+
+Zoglins have a chance of spawning inside overworld nether portals.
+* Type: `Boolean`
+* Default value: `false`
+* Allowed options: `true`, `false`
+* Categories: `FEATURE`, `DOORMAT`
