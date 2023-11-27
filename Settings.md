@@ -148,7 +148,6 @@ Compacts the tooltips of armor trims to a single line.
 * Categories: `CLIENT`, `TOOLTIP`, `DOORMAT`
 
 ## comparatorsReadThroughChains
-
 Comparators can read through chains, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
@@ -207,6 +206,9 @@ The type(s) of update crafters emit when changing state.
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
 
 ## deepslateDungeons
+
+<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/01c9bbee-235b-492d-9507-fc5e272bdde8" align="right" width="400"/>
+
 Dungeons that generate below y = 0 will be made of cobbled deepslate instead of cobblestone.
 * Type: `Boolean`
 * Default value: `false`
