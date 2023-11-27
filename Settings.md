@@ -583,9 +583,8 @@ Powering barrels with redstone forces them open.
 ***
 
 ### renewableCobwebs
-Cave spider spawners generate cobwebs between nearby solid faces each spawn cycle.
-Cobwebs generate within a 9x9x9 cube centred on the spawner (a 3x1x3 "ring" in the case of a trial spawner), forming only in block positions that have two or more supporting faces.
-The more supporting faces, the more likely the cobweb is to generate.
+Cave spider spawners can generate cobwebs each spawn cycle.
+For more information, read [the dedicated wiki page](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Using-renewableCobwebs).
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
