@@ -36,7 +36,7 @@ Speaking of doors, when Mojang first added droppers, dispensers and pistons into
 
 Interestingly, quasi-connectivity is an easy way to get these 3 components into a budded state. Bar a few exceptions, blocks only send block updates to the 6 adjacent blocks around them. A redstone source that is quasi-connected to a component is simply too far away to update the component beneath it.
 
-Like with any budded state, this can be resolved by giving it another block update via a note block for example.
+Like with any budded state, this can be resolved by giving it another block update via a note block for example. Remember that shape updates cannot be used to resolve budded components.
 
 ![](https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/c285bcb3-6205-4f74-af4e-2c8cb2f2e965)
 > A noteblock being used to resolve a quasi-powered dropper.
@@ -45,4 +45,8 @@ Note (lol) that a note block doesn't need to audibly play a sound in order to gi
 ***
 
 ### Customising the Rules
+Quasi-connectivity can be turned on or off for each component, and the default rule functionality always matches vanilla behaviour.
+
+The types of updates given off by components like note blocks when changing state can also be configured, and the rules accept `neither`, `block`, `shape` or `both`. `both` is the vanilla behaviour of note blocks, rails, pistons, TNT, bells and copper bulbs, where all others are `shape`.
+
 Using this information, feel free to mess around with the updateType and quasiConnecting rules, alongside interesting delays that components like lamps have. I've designed them to work in tandem with vanilla Carpet's [quasiConnectivity](https://github.com/gnembon/fabric-carpet/wiki/Current-Available-Settings#quasiconnectivity) setting, allowing you to change the range at which components can be quasi-connected to a power source. I hope you have fun, and please remember to report bugs to me via the [Github issues](https://github.com/axialeaa/DoormatCarpetExtension/issues) page.
