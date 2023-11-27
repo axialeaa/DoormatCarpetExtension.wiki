@@ -41,7 +41,7 @@ Whether barrels can be quasi-powered when redstoneOpensBarrels is enabled.
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, [`QC`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#qc), [`DOORMAT`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#doormat)
 * Additional notes:
-  * DON'T GET CONFUSED ABOUT THIS RULE! Interactivity with redstone is not something barrels normally possess. This rule is simply here for inclusion with [redstoneOpensBarrels](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#redstoneopensbarrels)!
+  * DON'T GET CONFUSED ABOUT THIS RULE! Interactivity with redstone is not something barrels normally possess. This rule is simply here for inclusion with [redstoneOpensBarrels](#redstoneopensbarrels)!
 ***
 
 ### barrelUpdateType
@@ -51,7 +51,7 @@ The type(s) of update barrels emit when changing state, when redstoneOpensBarrel
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, [`UPDATE`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#update), [`DOORMAT`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#doormat)
 * Additional notes:
-  * DON'T GET CONFUSED ABOUT THIS RULE! Interactivity with redstone is not something barrels normally possess. This rule is simply here for inclusion with [redstoneOpensBarrels](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#redstoneopensbarrels)!
+  * DON'T GET CONFUSED ABOUT THIS RULE! Interactivity with redstone is not something barrels normally possess. This rule is simply here for inclusion with [redstoneOpensBarrels](#redstoneopensbarrels)!
 ***
 
 ### bellQuasiConnecting
