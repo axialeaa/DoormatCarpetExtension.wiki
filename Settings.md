@@ -1,41 +1,40 @@
 These are all the rules currently available in Doormat. Like any other [Carpet](https://github.com/gnembon/fabric-carpet) extension and Carpet itself, you can configure these settings via `/carpet`, and list them via `/carpet list`.
+***
 
-## accurateAzaleaLeafDistribution
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/8f335575-2da1-4cf3-87be-c936e537e424" align="right" width="400"/>
-
+### accurateAzaleaLeafDistribution
 The distribution of azalea leaf types matches the azalea bush the tree is grown from.
 These features are controlled through `doormat/worldgen/configured_feature/azalea_tree_many_flowers.json` and `azalea_tree_no_flowers.json` respectively.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## azaleaLeavesGrowFlowers
+### azaleaLeavesGrowFlowers
 Azalea leaves grow flowers when fertilized.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## beaconsHealPets
+### beaconsHealPets
 Beacons with their secondary effect set to regeneration can heal nearby tamed mobs.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `SURVIVAL`, `DOORMAT`
+***
 
-## barrelItemDumping
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/98f909ca-8ce9-44bb-9104-2610c0c5941b" align="right" width="400"/>
-
+### barrelItemDumping
 Barrels facing down will eject all of their contained items when opened.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## barrelQuasiConnecting
+### barrelQuasiConnecting
 Whether barrels can be quasi-powered when redstoneOpensBarrels is enabled.
 * Type: `Boolean`
 * Default value: `false`
@@ -43,8 +42,9 @@ Whether barrels can be quasi-powered when redstoneOpensBarrels is enabled.
 * Categories: `FEATURE`, `QC`, `DOORMAT`
 * Additional notes:
   * DON'T GET CONFUSED ABOUT THIS RULE! Interactivity with redstone is not something barrels normally possess. This rule is simply here for inclusion with [redstoneOpensBarrels](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#redstoneopensbarrels)!
+***
 
-## barrelUpdateType
+### barrelUpdateType
 The type(s) of update barrels emit when changing state, when redstoneOpensBarrels is enabled.
 * Type: `NeighbourUpdateMode`
 * Default value: `both`
@@ -52,43 +52,49 @@ The type(s) of update barrels emit when changing state, when redstoneOpensBarrel
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
 * Additional notes:
   * DON'T GET CONFUSED ABOUT THIS RULE! Interactivity with redstone is not something barrels normally possess. This rule is simply here for inclusion with [redstoneOpensBarrels](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#redstoneopensbarrels)!
+***
 
-## bellQuasiConnecting
+### bellQuasiConnecting
 Whether bells can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## bellUpdateType
+### bellUpdateType
 The type(s) of update bells emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
+***
 
-## bulbOxidationStageSignal
+### bulbOxidationStageSignal
 Comparators measure the oxidation stages of copper bulbs, instead of a binary output.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## bulbQuasiConnecting
+### bulbQuasiConnecting
 Whether copper bulbs can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## bulbUpdateType
+### bulbUpdateType
 The type(s) of update copper bulbs emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
+***
 
-## chiseledBookshelfSignalBasis
+### chiseledBookshelfSignalBasis
 The thing comparators measure when outputting the signal strength of chiseled bookshelves.
 "interaction" is vanilla behavior, and is equal to the last slot interacted with.
 "fullness" depends on the number of books in the bookshelf.
@@ -97,15 +103,17 @@ Lerped interpolates from 1 to 15, instead of outputting the exact number.
 * Default value: `interaction`
 * Allowed options: `interaction`, `fullness`, `fullness_lerped`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## commandBlockQuasiConnecting
+### commandBlockQuasiConnecting
 Whether command blocks can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## commandRandomTick
+### commandRandomTick
 Enables /randomtick command to forcibly send randomTicks to the specified block position.
 * Type: `String`
 * Default value: `true`
@@ -115,73 +123,76 @@ Enables /randomtick command to forcibly send randomTicks to the specified block 
   * It has an accompanying command
   * Can be limited to 'ops' only, true/false for everyone/no one, or a custom permission level
   * Currently has an issue with generating multiple features for one plant
+***
 
-## compactEnchantTooltips
+### compactEnchantTooltips
 Compacts the tooltips of enchantments by listing them as a cycling carousel.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `CLIENT`, `TOOLTIP`, `DOORMAT`
+***
 
-## compactPotTooltips
+### compactPotTooltips
 Compacts the tooltips of decorated pots by grouping like sherds together.
 `ignore_bricks` removes bricks from the tooltips entirely.
 * Type: `PotTooltipMode`
 * Default value: `false`
 * Allowed options: `true`, `false`, `ignore_bricks`
 * Categories: `CLIENT`, `TOOLTIP`, `DOORMAT`
+***
 
-## compactTemplateTooltips
+### compactTemplateTooltips
 Compacts the tooltips of smithing templates by removing the "Applies to" and "Ingredients" text.
 This doesn't change practicality because the same information is provided in the smithing table itself.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `CLIENT`, `TOOLTIP`, `DOORMAT`
+***
 
-## compactTrimTooltips
+### compactTrimTooltips
 Compacts the tooltips of armor trims to a single line.
 `only_pattern` removes the material text but leaves the color formatting.
 * Type: `TrimTooltipMode`
 * Default value: `false`
 * Allowed options: `true`, `false`, `only_pattern`
 * Categories: `CLIENT`, `TOOLTIP`, `DOORMAT`
+***
 
-## comparatorsReadThroughChains
+### comparatorsReadThroughChains
 Comparators can read through chains, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `PARITY`, `DOORMAT`
+***
 
-## comparatorsReadThroughPaths
+### comparatorsReadThroughPaths
 Comparators can read through dirt paths, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `PARITY`, `DOORMAT`
+***
 
-## comparatorsReadThroughPistons
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/ae9bfd01-22bb-42f9-9ac6-c77061d36b93" align="right" width="400"/>
-
+### comparatorsReadThroughPistons
 Comparators can read through pistons, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `PARITY`, `DOORMAT`
+***
 
-## composterSideInputs
+### composterSideInputs
 Items can be inserted into composters from all 6 sides instead of just the top, via hoppers and droppers.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## consistentExplosionImmunity
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/b444fbbf-a4d2-405f-bb18-5761f15d7373" align="right" width="400"/>
-
+### consistentExplosionImmunity
 Explosion-immune blocks also apply this property to their dropped item counterparts.
 Though marked as "Works As Intended", this rule technically fixes this bug: https://bugs.mojang.com/browse/MC-212764
 * Type: `Boolean`
@@ -190,25 +201,25 @@ Though marked as "Works As Intended", this rule technically fixes this bug: http
 * Categories: `FEATURE`, `EXPERIMENTAL`, `BUGFIX`, `DOORMAT`
 * Additional notes:
   * Thanks to my friend [intricate](https://github.com/lntricate1) for critiquing my code and providing a formula to calculate explosion immunity on the fly <3
+***
 
-## crafterQuasiConnecting
+### crafterQuasiConnecting
 Whether crafters can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## crafterUpdateType
+### crafterUpdateType
 The type(s) of update crafters emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
+***
 
-## deepslateDungeons
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/01c9bbee-235b-492d-9507-fc5e272bdde8" align="right" width="400"/>
-
+### deepslateDungeons
 Dungeons that generate below y = 0 will be made of cobbled deepslate instead of cobblestone.
 * Type: `Boolean`
 * Default value: `false`
@@ -216,59 +227,67 @@ Dungeons that generate below y = 0 will be made of cobbled deepslate instead of 
 * Categories: `SURVIVAL`, `FEATURE`, `DOORMAT`
 * Additional notes:
   * This will not affect previously-generated chunks, so if you intend to feature this modification on a long-term survival world, it's best to enable the setting right away.
+***
 
-## disableEndPortalCrossing
+### disableEndPortalCrossing
 Disables travelling through end portals.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `CREATIVE`, `DOORMAT`
+***
 
-## disableNetherPortalCrossing
+### disableNetherPortalCrossing
 Disables travelling through nether portals.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `CREATIVE`, `DOORMAT`
+***
 
-## disablePetAttacking
+### disablePetAttacking
 Disables players harming tamed mobs.
 `owned` allows players to hit pets that aren't their own.
 * Type: `PetHurtMode`
 * Default value: `false`
 * Allowed options: `true`, `false`, `owned`
 * Categories: `SURVIVAL`, `DOORMAT`
+***
 
-## disableShulkerReproduction
+### disableShulkerReproduction
 Disables shulkers duplicating when hit by bullets.
 Intended to be used in tandem with carpet's shulkerSpawningInEndCities.
 * Type: `boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `CREATIVE`, `SURVIVAL`, `DOORMAT`
+***
 
-## dispenserQuasiConnecting
+### dispenserQuasiConnecting
 Whether dispensers and droppers can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## dispenserUpdateType
+### dispenserUpdateType
 The type(s) of update dispensers and droppers emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
+***
 
-## doorQuasiConnecting
+### doorQuasiConnecting
 Whether doors can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## doorUpdateType
+### doorUpdateType
 The type(s) of update doors emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `shape`
@@ -276,66 +295,75 @@ The type(s) of update doors emit when changing state.
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
 * Additional notes:
   * Disabling shape updates affects the connection between the two halves of the door
+***
 
-## fenceGateQuasiConnecting
+### fenceGateQuasiConnecting
 Whether fence gates can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## fenceGateUpdateType
+### fenceGateUpdateType
 The type(s) of update fence gates emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `shape`
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
+***
 
-## fireAspectLighting
+### fireAspectLighting
 Items enchanted with fire aspect can be used to light campfires, candles and TNT, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `PARITY`, `DOORMAT`
+***
 
-## forceGrassSpread
+### forceGrassSpread
 Grass and mycelium can instantly spread to adjacent fertilized dirt.
 This behaves the same as nylium in vanilla.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## growableSwampOakTrees
+### growableSwampOakTrees
 Oak saplings grow into swamp oaks in swamp biomes.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## hopperQuasiConnecting
+### hopperQuasiConnecting
 Whether hoppers can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## hopperTransferTime
+### hopperTransferTime
 The length of time in ticks it takes for a hopper to transfer an item.
 * Type: `Integer`
 * Default value: `8`
 * Categories: `FEATURE`, `APRIL_FOOLS`, `DOORMAT`
 * Additional notes:
   * Must be a number from 1 to 1200
+***
 
-## hopperUpdateType
+### hopperUpdateType
 The type(s) of update hoppers emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `shape`
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
+***
 
-## huskWashing
+### huskWashing
 Adult husks drop 1-3 sand when converting into zombies.
 * Type: `Boolean`
 * Default value: `false`
@@ -343,8 +371,9 @@ Adult husks drop 1-3 sand when converting into zombies.
 * Categories: `FEATURE`, `DOORMAT`
 * Additional notes:
   * Technically renewable sand; renamed to avoid conflict with other carpet extension mods
+***
 
-## insomniaDaysSinceSlept
+### insomniaDaysSinceSlept
 The number of sleepless nights after which phantoms can spawn.
 * Type: `Integer`
 * Default value: `3`
@@ -352,42 +381,41 @@ The number of sleepless nights after which phantoms can spawn.
 * Categories: `SURVIVAL`, `DOORMAT`
 * Additional notes:
   * Must be a non-negative number
+***
 
-## jukeboxDiscProgressSignal
+### jukeboxDiscProgressSignal
 Comparators measure how much of the music disc has been played by the jukebox, instead of the disc index.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## lampQuasiConnecting
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/a55c9cd7-8349-4c0a-ae52-ed03e309a6d3" align="right" width="400"/>
-
+### lampQuasiConnecting
 Whether redstone lamps can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## lampUpdateType
+### lampUpdateType
 The type(s) of update redstone lamps emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `shape`
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
+***
 
-## leavesNoCollision
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/de7db87a-3d70-424a-857d-e49aa57f4fb0" align="right" width="400"/>
-
+### leavesNoCollision
 Disables the tangibility of leaves, making it easier to traverse areas with lots of trees.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## maxMinecartSpeed
+### maxMinecartSpeed
 The maximum speed minecarts can travel at in blocks per second.
 Underwater max speed will always be half of this number.
 * Type: `Double`
@@ -396,41 +424,43 @@ Underwater max speed will always be half of this number.
 * Categories: `CREATIVE`, `DOORMAT`
 * Additional notes:
   * Must be a non-negative number
+***
 
-## mossSpreadToCobblestone
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/360925e4-ff5c-40e2-9746-39dbbd6a4e88" align="right" width="400"/>
-
+### mossSpreadToCobblestone
 Moss can convert nearby cobblestone to mossy cobblestone when fertilized.
 This feature is controlled through `doormat/worldgen/configured_feature/mossy_cobblestone_patch.json`.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## mossSpreadToStoneBricks
+### mossSpreadToStoneBricks
 Moss can convert nearby cobblestone to mossy cobblestone when fertilized.
 This feature is controlled through `doormat/worldgen/configured_feature/mossy_stone_bricks_patch.json`.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## noteBlockQuasiConnecting
+### noteBlockQuasiConnecting
 Whether note blocks can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## noteBlockUpdateType
+### noteBlockUpdateType
 The type(s) of update note blocks emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
+***
 
-## peacefulMonsterSpawning
+### peacefulMonsterSpawning
 Hostile mobs can passively spawn in peaceful mode.
 `true` entirely matches easy mode behavior.
 `below_surface` ensures that there is always a roof above the spawning location of a mob.
@@ -443,8 +473,9 @@ Hostile mobs can passively spawn in peaceful mode.
 * Additional notes:
   * `below_surface` utilises the `MOTION_BLOCKING_NO_LEAVES` heightmap algorithm.
   * Due to how baked-in the peaceful mob system is, this rule modifies a <strong>LOT</strong> of classes. If I've missed something, report it to me via the Github issues page.
+***
 
-## phantomMinSpawnAltitude
+### phantomMinSpawnAltitude
 The minimum y height the player needs to be standing at in order to spawn phantoms.
 * Type: `Integer`
 * Default value: `63`
@@ -452,23 +483,26 @@ The minimum y height the player needs to be standing at in order to spawn phanto
 * Categories: `SURVIVAL`, `DOORMAT`
 * Additional notes:
   * Must be a non-negative number
+***
 
-## pistonMovementTime
+### pistonMovementTime
 The length of time in ticks it takes for a piston to fully extend or retract.
 * Type: `Integer`
 * Default value: `2`
 * Categories: `FEATURE`, `DOORMAT`
 * Additional notes:
   * Must be a number from 1 to 1200
+***
 
-## pistonQuasiConnecting
+### pistonQuasiConnecting
 Whether pistons can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## pistonUpdateType
+### pistonUpdateType
 The type(s) of update pistons emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `both`
@@ -478,36 +512,41 @@ The type(s) of update pistons emit when changing state.
   * Expect many issues to arise from removing shape updates from pistons
     * `neither` has the capability of deleting blocks on motion
   * Piston heads currently emit an elusive block update when they start to retract, regardless of this setting
+***
 
-## playersDropAllXp
+### playersDropAllXp
 Players drop all of their XP on death instead of a capped amount.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `SURVIVAL`, `DOORMAT`
+***
 
-## portalForceTicking
+### portalForceTicking
 Nether portal blocks randomTick when lit, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `PARITY`, `DOORMAT`
+***
 
-## propagulePropagation
+### propagulePropagation
 Mangrove propagules actually propagate, falling from trees and planting themselves automatically.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## railQuasiConnecting
+### railQuasiConnecting
 Whether rails can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## railUpdateType
+### railUpdateType
 The type(s) of update rails emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `both`
@@ -515,25 +554,25 @@ The type(s) of update rails emit when changing state.
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
 * Additional notes:
   * Disabling either kind of update affects the redstone connections between rails
+***
 
-## ravagersStompPlants
+### ravagersStompPlants
 Ravagers can break plants, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `PARITY`, `DOORMAT`
+***
 
-## reachAroundBridging
+### reachAroundBridging
 Blocks can be placed by aiming in front of the block you're standing on, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `CLIENT`, `PARITY`, `DOORMAT`
+***
 
-## redstoneOpensBarrels
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/38cc2c5f-8ccb-4e58-8544-0ab649293d41" align="right" width="400"/>
-
+### redstoneOpensBarrels
 Powering barrels with redstone forces them open.
 * Type: `Boolean`
 * Default value: `false`
@@ -541,8 +580,9 @@ Powering barrels with redstone forces them open.
 * Categories: `FEATURE`, `DOORMAT`
 * Additional notes:
   * This can be used in tandem with barrelItemDumping to make auto-droppers, and can be customized fully with barrelQuasiConnecting and barrelUpdateType.
+***
 
-## renewableCobwebs
+### renewableCobwebs
 Cave spider spawners generate cobwebs between nearby solid faces each spawn cycle.
 Cobwebs generate within a 9x9x9 cube centred on the spawner (a 3x1x3 "ring" in the case of a trial spawner), forming only in block positions that have two or more supporting faces.
 The more supporting faces, the more likely the cobweb is to generate.
@@ -552,28 +592,25 @@ The more supporting faces, the more likely the cobweb is to generate.
 * Categories: `FEATURE`, `DOORMAT`
 * Additional notes:
   * This makes me super happy to show you. This feature had a lot of planning and testing put behind it, and it measured my expertise in a really fascinating way. I really hope you enjoy <3
+***
 
-## renewableGildedBlackstone
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/34b79174-8429-4c6c-abda-d49f075ac1b2" align="right" width="400"/>
-
+### renewableGildedBlackstone
 Blackstone adjacent to underwater magma blocks slowly becomes gilded over time.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## renewableSporeBlossoms
+### renewableSporeBlossoms
 Spore blossoms generate underneath fertilized moss blocks.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## softInversion
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/ff391667-b51b-4c60-9d96-bea10b20f1da" align="right" width="400"/>
-
+### softInversion
 Redstone torches placed on the sides of pistons deactivate when the piston extends, like in Bedrock Edition.
 * Type: `Boolean`
 * Default value: `false`
@@ -581,78 +618,85 @@ Redstone torches placed on the sides of pistons deactivate when the piston exten
 * Categories: `FEATURE`, `PARITY`, `DOORMAT`
 * Additional notes:
   * This hasn't reached total parity yet. For example, Bedrock Edition's implementation treats pistons as solid blocks in this instance, powering the torch when the piston is powered, not when it extends. Due to the differences in Java Edition's neighbor update system, such an implementation would cause the torches to become budded if the piston was powered and couldn't extend (the thing that gives neighbor updates). I opted for this method, which should stay true to Java's quirks as the real soft inversion does to Bedrock's. :)
+***
 
-## solidEntityCollision
+### solidEntityCollision
 Living entities can be collided with like boats.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `APRIL_FOOLS`, `DOORMAT`
+***
 
-## sporeBlossomDuplication
+### sporeBlossomDuplication
 Spore blossoms drop themselves when fertilized, the same way tall flowers do.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## stickyPillarBlocks
+### stickyPillarBlocks
 Pillar blocks like logs and bone blocks stick to each other based on the axis direction when moved.
 `stick_to_all` causes them to connect to each other regardless of axis direction.
 * Type: `ChainStoneMode`
 * Default value: `false`
 * Allowed options: `true`, `false`, `stick_to_all`
 * Categories: `FEATURE`, `DOORMAT`
+***
 
-## stickyStickyPistons
+### stickyStickyPistons
 Sticky pistons act like directional slime blocks.
 `stick_to_all` causes them to stick omnidirectionally like normal slime blocks.
 * Type: `ChainStoneMode`
 * Default value: `false`
 * Allowed options: `true`, `false`, `stick_to_all`
 * Categories: `FEATURE`, `APRIL_FOOLS`, `DOORMAT`
+***
 
-## structureBlockQuasiConnecting
+### structureBlockQuasiConnecting
 Whether structure blocks can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## thornyRoseBush
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/bb3fc5ed-61b6-42f0-bce9-98ae8dcf202e" align="right" width="400"/>
-
+### thornyRoseBush
 Similarly to sweet berry bushes, rose bushes deal damage when you walk inside them.
 This even has a unique death message!
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `SURVIVAL`, `DOORMAT`
+***
 
-## tntQuasiConnecting
+### tntQuasiConnecting
 Whether TNT can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## tntUpdateType
+### tntUpdateType
 The type(s) of update TNT emits when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
+***
 
-## torchBurnoutFlickerAmount
+### torchBurnoutFlickerAmount
 The number of times a redstone torch can flicker in the designated timespan before burning out.
 * Type: `Integer`
 * Default value: `8`
 * Categories: `FEATURE`, `DOORMAT`
 * Additional notes:
   * Must be a non-negative number
+***
 
-## torchBurnoutTime
+### torchBurnoutTime
 If a redstone torch exceeds the maximum number of flickers during this timespan, it will burn out.
 40 is the value that matches Bedrock Edition's behavior.
 * Type: `Integer`
@@ -661,32 +705,33 @@ If a redstone torch exceeds the maximum number of flickers during this timespan,
 * Categories: `FEATURE`, `DOORMAT`
 * Additional notes:
   * Must be a non-negative number
+***
 
-## trapdoorQuasiConnecting
+### trapdoorQuasiConnecting
 Whether trapdoors can be quasi-powered.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, `QC`, `DOORMAT`
+***
 
-## trapdoorUpdateType
+### trapdoorUpdateType
 The type(s) of update trapdoors emit when changing state.
 * Type: `NeighbourUpdateMode`
 * Default value: `shape`
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, `UPDATE`, `DOORMAT`
+***
 
-## trialSpawnerSheepActivation
+### trialSpawnerSheepActivation
 Sheep activate trial spawners instead of players.
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `CREATIVE`, `DOORMAT`
+***
 
-## zoglinsSpawnInPortals
-
-<img src="https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/c70383ac-564a-4ede-b27f-40906d5e3f60" align="right" width="400"/>
-
+### zoglinsSpawnInPortals
 Zoglins have a chance of spawning inside overworld nether portals.
 * Type: `Boolean`
 * Default value: `false`
