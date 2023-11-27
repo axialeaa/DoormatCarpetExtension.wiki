@@ -12,6 +12,9 @@ Heightmaps are in-game methods to store the highest block on an x and z coordina
 * `MOTION_BLOCKING` is the same as ocean floor but includes liquids.
 * `MOTION_BLOCKING_NO_LEAVES` is the same as motion blocking but ignores leaves.
 
+![](https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/dfdf2a32-b7bf-4b71-b608-634efb5b152e)
+> An example terrain column, with the corresponding heightmap values labelled.
+
 Choosing `below_surface` makes sure all monsters spawn beneath the `MOTION_BLOCKING_NO_LEAVES` heightmap type, restricting them to rooms with rooves, caves, beneath overhangs and inside archways.
 
 Due to the no leaves specification, they will not spawn in forests.
