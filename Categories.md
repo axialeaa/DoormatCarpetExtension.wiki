@@ -1,11 +1,11 @@
 These are Doormat's exclusive rule categories which can be used to filter `/carpet list`.
 ***
 
-### doormat
+### Doormat
 * Applied to every setting in Doormat
 ***
 
-### parity
+### Parity
 * Has behaviour that matches, or is close to, something from the Bedrock codebase
 * Applied to:
 <br>[comparatorsReadThroughChains](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#comparatorsReadThroughChains)
@@ -18,7 +18,7 @@ These are Doormat's exclusive rule categories which can be used to filter `/carp
 <br>[softInversion](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#softInversion)
 ***
 
-### tooltip
+### Tooltip
 * Modifies item tooltips on the client side
 * Applied to:
 <br>[compactEnchantTooltips](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#compactEnchantTooltips)
@@ -27,7 +27,7 @@ These are Doormat's exclusive rule categories which can be used to filter `/carp
 <br>[compactTrimTooltips](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#compactTrimTooltips)
 ***
 
-### update
+### Update
 * Modifies the type(s) of updates this component gives
 * Applied to:
 <br>[barrelUpdateType](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#barrelUpdateType)
@@ -46,7 +46,7 @@ These are Doormat's exclusive rule categories which can be used to filter `/carp
 <br>[trapdoorUpdateType](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#trapdoorUpdateType)
 ***
 
-### qc
+### QC
 * Modifies whether this component should be capable of being quasi-powered
 * Applied to:
 <br>[barrelQuasiConnecting](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#barrelQuasiConnecting)
@@ -67,7 +67,7 @@ These are Doormat's exclusive rule categories which can be used to filter `/carp
 <br>[trapdoorQuasiConnecting](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#trapdoorQuasiConnecting)
 ***
 
-### april_fools
+### April_Fools
 * Is a rule from snapshot 23w13a_or_b
 * Applied to:
 <br>[hopperTransferTime](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#hopperTransferTime)
