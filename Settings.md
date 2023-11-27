@@ -1,3 +1,4 @@
+These are all the rules currently available in Doormat. Like any other [Carpet](https://github.com/gnembon/fabric-carpet) extension and Carpet itself, you can configure these settings via `/carpet`, and list them via `/carpet list`.
 ## accurateAzaleaLeafDistribution
 The distribution of azalea leaf types matches the azalea bush the tree is grown from.
 These features are controlled through `doormat/worldgen/configured_feature/azalea_tree_many_flowers.json` and `azalea_tree_no_flowers.json` respectively.
