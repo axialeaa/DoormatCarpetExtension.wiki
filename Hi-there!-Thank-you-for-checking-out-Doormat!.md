@@ -1,3 +1,4 @@
+# Hi there! Thank you for checking out Doormat!
 ## The what.
 Doormat is a [Carpet](https://github.com/gnembon/fabric-carpet) extension without any particular focus. I just add features to it that I deem to be interesting from a game design perspective, and challenging from a development perspective! Like Carpet itself, all the features in this mod are disabled by default, giving you full ability to customise your gameplay experience.
 
