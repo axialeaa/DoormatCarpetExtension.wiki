@@ -1,7 +1,7 @@
 Though simple in principle, [peacefulMonsterSpawning](https://github.com/axialeaa/DoormatCarpetExtension/wiki/All-Current-Settings#peacefulMonsterSpawning) is, by far, the most complicated rule I've implemented so far. It modifies a total of 18 classes, just to bypass instances of `getDifficulty() != Difficulty.PEACEFUL` all throughout the game! For this reason, I've dedicated this page to breaking up the functionality of each enumerator option so you can streamline your peaceful playthrough!
 ***
 
-### Options
+### Enum Options
 After typing in `/carpet peacefulMonsterSpawning`, you can append any of the 5 enum options: `false`, `true`, `below_surface`, `below_sea` or `unnatural`. False retains vanilla behaviour, whereas true extends easy mode behaviour to peaceful as well.
 ***
 
