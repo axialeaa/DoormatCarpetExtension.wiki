@@ -1,4 +1,4 @@
-These are all the rules currently available in Doormat. Like any other [Carpet](https://github.com/gnembon/fabric-carpet) extension and Carpet itself, you can configure these settings via `/carpet`, and list them via `/carpet list`.
+These are all the rules currently available in <strong>Doormat</strong>. Like any other [Carpet](https://github.com/gnembon/fabric-carpet) extension and Carpet itself, you can configure these settings via `/carpet`, and list them via `/carpet list`.
 ***
 
 ### accurateAzaleaLeafDistribution
