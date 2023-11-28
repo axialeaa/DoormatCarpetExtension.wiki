@@ -1,5 +1,5 @@
 ### The what.
-Doormat is a [Carpet](https://github.com/gnembon/fabric-carpet) extension without any particular focus. I just add features to it that I deem to be interesting from a game design perspective, and challenging from a development perspective! Like Carpet itself, all the features in this mod are disabled by default, giving you full ability to customise your gameplay experience.
+Doormat is a [Carpet](https://github.com/gnembon/fabric-carpet) extension without any particular focus; I just add features to it that I deem to be interesting from a game design perspective, and challenging from a development perspective! Like Carpet itself, all the features in this mod are disabled by default, giving you full ability to customize your gameplay experience.
 
 Despite not having a focus, you can find many features relating to redstone. For example, there are rules under the /carpet command alias to configure quasi-connectivity for all redstone components, and even add it to components that didn't have it before!
 ***
