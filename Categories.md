@@ -6,7 +6,7 @@ These are Doormat's exclusive rule categories which can be used to filter `/carp
 ***
 
 ### Parity
-* Has behaviour that matches, or is close to, something from the Bedrock codebase
+* Has behavior that matches, or is close to, something from the Bedrock codebase
 * Applied to:
 <br>[comparatorsReadThroughChains](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#comparatorsReadThroughChains)
 <br>[comparatorsReadThroughPaths](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#comparatorsReadThroughPaths)
