@@ -2,7 +2,7 @@ Though simple in principle, [peacefulMonsterSpawning](https://github.com/axialea
 ***
 
 ### Enum Options
-After typing in `/carpet peacefulMonsterSpawning`, you can append any of the 5 enum options: `false`, `true`, `below_surface`, `below_sea` or `unnatural`. False retains vanilla behaviour, whereas true extends easy mode behaviour to peaceful as well.
+After typing in `/carpet peacefulMonsterSpawning`, you can append any of the 5 enum options: `false`, `true`, `below_surface`, `below_sea` or `unnatural`. False retains vanilla behavior, whereas true extends easy mode behavior to peaceful as well.
 ***
 
 ### Below_Surface and Heightmaps
