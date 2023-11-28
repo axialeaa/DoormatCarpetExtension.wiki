@@ -574,7 +574,7 @@ Powering barrels with redstone forces them open.
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, [`DOORMAT`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#doormat)
 * Additional notes:
-  * This can be used in tandem with barrelItemDumping to make auto-droppers, and can be customized fully with barrelQuasiConnecting and barrelUpdateType.
+  * This can be used in tandem with [barrelItemDumping](#barrelItemDumping) to make auto-droppers, and can be customized fully with barrelQuasiConnecting(#barrelQuasiConnecting) and barrelUpdateType(#barrelUpdateType).
 ***
 
 ### renewableCobwebs
