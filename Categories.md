@@ -1,4 +1,4 @@
-These are Doormat's exclusive rule categories which can be used to filter `/carpet list`.
+These are <strong>Doormat</strong>'s exclusive rule categories which can be used to filter `/carpet list`.
 ***
 
 ### Doormat
