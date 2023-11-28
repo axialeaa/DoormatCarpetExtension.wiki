@@ -2,7 +2,7 @@ These are <strong>Doormat</strong>'s exclusive rule categories which can be used
 ***
 
 ### Doormat
-* Applied to every setting in Doormat
+* Applied to every setting in <strong>Doormat</strong>
 ***
 
 ### Parity
