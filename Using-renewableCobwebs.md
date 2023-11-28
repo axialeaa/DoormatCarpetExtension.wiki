@@ -1,4 +1,4 @@
-[renewableCobwebs](https://github.com/axialeaa/DoormatCarpetExtension/wiki/All-Current-Settings#renewableCobwebs) is one of the more complex and fleshed-out features in Doormat, and the mechanics behind it are rather convoluted. For good reason, I might add--this implementation feels rather pure and faithful to Minecraft's own goals. I've dedicated this page to diving into these mechanics without fear of making the [settings page](https://github.com/axialeaa/DoormatCarpetExtension/wiki/All-Current-Settings) too long!
+[renewableCobwebs](https://github.com/axialeaa/DoormatCarpetExtension/wiki/All-Current-Settings#renewableCobwebs) is one of the more complex and fleshed-out features in <strong>Doormat</strong>, and the mechanics behind it are rather convoluted. For good reason, I might add--this implementation feels rather pure and faithful to Minecraft's own goals. I've dedicated this page to diving into these mechanics without fear of making the [settings page](https://github.com/axialeaa/DoormatCarpetExtension/wiki/All-Current-Settings) too long!
 ***
 
 ### Spawn Cycles and Spawn Ranges
