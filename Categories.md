@@ -27,7 +27,7 @@ These are <strong>Doormat</strong>'s exclusive rule categories which can be used
 <br>[compactTrimTooltips](All-Current-Settings#compactTrimTooltips)
 ***
 
-### Update
+### Update_Type
 * Modifies the type(s) of updates this component gives
 * Applied to:
 <br>[barrelUpdateType](All-Current-Settings#barrelUpdateType)
