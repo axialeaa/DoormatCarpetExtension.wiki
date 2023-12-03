@@ -73,6 +73,7 @@ These are <strong>Doormat</strong>'s exclusive rule categories which can be used
 <br>[hopperTransferTime](All-Current-Settings#hopperTransferTime)
 <br>[solidEntityCollision](All-Current-Settings#solidEntityCollision)
 <br>[stickyStickyPistons](All-Current-Settings#compactTemplateTooltips)
+***
 
 ### Retro
 * Restores behavior from old or unreleased iterations
