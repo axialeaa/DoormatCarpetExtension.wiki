@@ -73,3 +73,8 @@ These are <strong>Doormat</strong>'s exclusive rule categories which can be used
 <br>[hopperTransferTime](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#hopperTransferTime)
 <br>[solidEntityCollision](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#solidEntityCollision)
 <br>[stickyStickyPistons](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Settings#compactTemplateTooltips)
+
+### Retro
+* Restores behavior from old or unreleased iterations
+* Applied to:
+<br>[retroRepeaterDelay](Settings#retroRepeaterDelay)
