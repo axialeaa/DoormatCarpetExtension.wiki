@@ -1,4 +1,4 @@
-Interesting to explore, <strong>Doormat</strong> contains 4 settings to compress the visual appearances of certain hefty-looking item tooltips in the game. 
+<strong>Doormat</strong> contains 4 settings to compress the visual appearances of certain hefty-looking item tooltips in the game. 
 These settings can be enabled client-side, without needing <strong>Doormat</strong> installed on the server.
 ***
 
