@@ -45,11 +45,11 @@ Whether barrels can be quasi-powered when redstoneOpensBarrels is enabled.
 ***
 
 ### barrelUpdateType
-The type(s) of update barrels emit when changing state, when redstoneOpensBarrels is enabled.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type barrels emit when changing state, when redstoneOpensBarrels is enabled.
+* Type: `UpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 * Additional notes:
   * DON'T GET CONFUSED ABOUT THIS RULE! Interactivity with redstone is not something barrels normally possess. This rule is simply here for inclusion with [redstoneOpensBarrels](#redstoneopensbarrels)!
 ***
@@ -63,11 +63,11 @@ Whether bells can be quasi-powered.
 ***
 
 ### bellUpdateType
-The type(s) of update bells emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type bells emit when changing state.
+* Type: `UpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 ***
 
 ### bulbOxidationStageSignal
@@ -87,11 +87,11 @@ Whether copper bulbs can be quasi-powered.
 ***
 
 ### bulbUpdateType
-The type(s) of update copper bulbs emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type copper bulbs emit when changing state.
+* Type: `UpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 ***
 
 ### chiseledBookshelfSignalBasis
@@ -211,11 +211,11 @@ Whether crafters can be quasi-powered.
 ***
 
 ### crafterUpdateType
-The type(s) of update crafters emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type crafters emit when changing state.
+* Type: `UpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 ***
 
 ### cryingObsidianPortalFrames
@@ -279,11 +279,11 @@ Whether dispensers and droppers can be quasi-powered.
 ***
 
 ### dispenserUpdateType
-The type(s) of update dispensers and droppers emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type dispensers and droppers emit when changing state.
+* Type: `UpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 ***
 
 ### doorQuasiConnecting
@@ -295,13 +295,13 @@ Whether doors can be quasi-powered.
 ***
 
 ### doorUpdateType
-The type(s) of update doors emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type doors emit when changing state.
+* Type: `UpdateMode`
 * Default value: `shape`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 * Additional notes:
-  * Disabling shape updates affects the connection between the two halves of the door
+  * Disabling shape update_types affects the connection between the two halves of the door
 ***
 
 ### fastLeafDecay
@@ -324,11 +324,11 @@ Whether fence gates can be quasi-powered.
 ***
 
 ### fenceGateUpdateType
-The type(s) of update fence gates emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type fence gates emit when changing state.
+* Type: `UpdateMode`
 * Default value: `shape`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 ***
 
 ### fireAspectLighting
@@ -374,11 +374,11 @@ The length of time in ticks it takes for a hopper to transfer an item.
 ***
 
 ### hopperUpdateType
-The type(s) of update hoppers emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type hoppers emit when changing state.
+* Type: `UpdateMode`
 * Default value: `shape`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 ***
 
 ### huskWashing
@@ -418,11 +418,11 @@ Whether redstone lamps can be quasi-powered.
 ***
 
 ### lampUpdateType
-The type(s) of update redstone lamps emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type redstone lamps emit when changing state.
+* Type: `UpdateMode`
 * Default value: `shape`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 ***
 
 ### leavesNoCollision
@@ -471,11 +471,11 @@ Whether note blocks can be quasi-powered.
 ***
 
 ### noteBlockUpdateType
-The type(s) of update note blocks emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type note blocks emit when changing state.
+* Type: `UpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 ***
 
 ### peacefulMonsterSpawning
@@ -516,15 +516,15 @@ Whether pistons can be quasi-powered.
 ***
 
 ### pistonUpdateType
-The type(s) of update pistons emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type pistons emit when changing state.
+* Type: `UpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 * Additional notes: 
-  * Expect many issues to arise from removing shape updates from pistons
+  * Expect many issues to arise from removing shape update_types from pistons
     * `neither` has the capability of deleting blocks on motion
-  * Piston heads currently emit an elusive block update when they start to retract, regardless of this setting
+  * Piston heads currently emit an elusive block update_type when they start to retract, regardless of this setting
 ***
 
 ### playersDropAllXp
@@ -560,13 +560,13 @@ Whether rails can be quasi-powered.
 ***
 
 ### railUpdateType
-The type(s) of update rails emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type rails emit when changing state.
+* Type: `UpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 * Additional notes:
-  * Disabling either kind of update affects the redstone connections between rails
+  * Disabling either kind of update_type affects the redstone connections between rails
 ***
 
 ### ravagersStompPlants
@@ -636,7 +636,7 @@ Redstone torches placed on the sides of pistons deactivate when the piston exten
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, [`PARITY`](Categories#parity), [`DOORMAT`](Categories#doormat)
 * Additional notes:
-  * This hasn't reached total parity yet. For example, Bedrock Edition's implementation treats pistons as solid blocks in this instance, powering the torch when the piston is powered, not when it extends. Due to the differences in Java Edition's neighbor update system, such an implementation would cause the torches to become budded if the piston was powered and couldn't extend (the thing that gives neighbor updates). I opted for this method, which should stay true to Java's quirks as the real soft inversion does to Bedrock's. :)
+  * This hasn't reached total parity yet. For example, Bedrock Edition's implementation treats pistons as solid blocks in this instance, powering the torch when the piston is powered, not when it extends. Due to the differences in Java Edition's neighbor update_type system, such an implementation would cause the torches to become budded if the piston was powered and couldn't extend (the thing that gives neighbor update_types). I opted for this method, which should stay true to Java's quirks as the real soft inversion does to Bedrock's. :)
 ***
 
 ### solidEntityCollision
@@ -699,11 +699,11 @@ Whether TNT can be quasi-powered.
 ***
 
 ### tntUpdateType
-The type(s) of update TNT emits when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type TNT emits when changing state.
+* Type: `UpdateMode`
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 ***
 
 ### torchBurnoutFlickerAmount
@@ -735,11 +735,11 @@ Whether trapdoors can be quasi-powered.
 ***
 
 ### trapdoorUpdateType
-The type(s) of update trapdoors emit when changing state.
-* Type: `NeighbourUpdateMode`
+The type(s) of update_type trapdoors emit when changing state.
+* Type: `UpdateMode`
 * Default value: `shape`
 * Allowed options: `neither`, `block`, `shape`, `both`
-* Categories: `FEATURE`, [`UPDATE`](Categories#update), [`DOORMAT`](Categories#doormat)
+* Categories: `FEATURE`, [`UPDATE_TYPE`](Categories#update_type), [`DOORMAT`](Categories#doormat)
 ***
 
 ### trialSpawnerSheepActivation
