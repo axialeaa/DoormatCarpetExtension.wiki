@@ -126,7 +126,7 @@ Enables /randomtick command to forcibly send randomTicks to the specified block 
 ***
 
 ### compactEnchantTooltips
-Compacts the tooltips of enchantments by listing them as a cycling carousel.
+Compacts the tooltips of enchantments by listing them as a cycling carousel. For more information, [click here](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Using-Compact-Tooltip-Rules)!
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
@@ -134,7 +134,7 @@ Compacts the tooltips of enchantments by listing them as a cycling carousel.
 ***
 
 ### compactPotTooltips
-Compacts the tooltips of decorated pots by grouping like sherds together.
+Compacts the tooltips of decorated pots by grouping like sherds together. For more information, [click here](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Using-Compact-Tooltip-Rules)!
 `ignore_bricks` removes bricks from the tooltips entirely.
 * Type: `PotTooltipMode`
 * Default value: `false`
@@ -143,8 +143,7 @@ Compacts the tooltips of decorated pots by grouping like sherds together.
 ***
 
 ### compactTemplateTooltips
-Compacts the tooltips of smithing templates by removing the "Applies to" and "Ingredients" text.
-This doesn't change practicality because the same information is provided in the smithing table itself.
+Compacts the tooltips of smithing templates by removing the "Applies to" and "Ingredients" text. For more information, [click here](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Using-Compact-Tooltip-Rules)!
 * Type: `Boolean`
 * Default value: `false`
 * Allowed options: `true`, `false`
@@ -153,7 +152,7 @@ This doesn't change practicality because the same information is provided in the
 
 ### compactTrimTooltips
 Compacts the tooltips of armor trims to a single line.
-`only_pattern` removes the material text but leaves the color formatting.
+`only_pattern` removes the material text but leaves the color formatting. For more information, [click here](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Using-Compact-Tooltip-Rules)!
 * Type: `TrimTooltipMode`
 * Default value: `false`
 * Allowed options: `true`, `false`, `only_pattern`
@@ -217,6 +216,14 @@ The type(s) of update crafters emit when changing state.
 * Default value: `both`
 * Allowed options: `neither`, `block`, `shape`, `both`
 * Categories: `FEATURE`, [`UPDATE`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#update), [`DOORMAT`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#doormat)
+***
+
+### cryingObsidianPortalFrames
+Crying obsidian can be used in the frames of nether portals.
+* Type: `Boolean`
+* Default value: `false`
+* Allowed options: `true`, `false`
+* Categories: `FEATURE`, [`DOORMAT`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#doormat)
 ***
 
 ### deepslateDungeons
@@ -295,6 +302,17 @@ The type(s) of update doors emit when changing state.
 * Categories: `FEATURE`, [`UPDATE`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#update), [`DOORMAT`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#doormat)
 * Additional notes:
   * Disabling shape updates affects the connection between the two halves of the door
+***
+
+### fastLeafDecay
+The chance per gametick of leaves decaying when their supporting logs are removed.
+0 restores vanilla randomTick behavior, and 0.075 is the same as [Vanilla Tweaks' datapack](https://vanillatweaks.net/picker/datapacks/).
+* Type: `Double`
+* Default value: `0.0`
+* Suggested options: `8.0`, `16.0`
+* Categories: `FEATURE`, [`DOORMAT`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#doormat)
+* Additional notes:
+  * Must be between 0 and 1
 ***
 
 ### fenceGateQuasiConnecting
@@ -601,6 +619,14 @@ Spore blossoms generate underneath fertilized moss blocks.
 * Default value: `false`
 * Allowed options: `true`, `false`
 * Categories: `FEATURE`, [`DOORMAT`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#doormat)
+***
+
+### retroRepeaterDelay
+Repeaters have delays of 2, 4, 10 and 14 ticks respectively, like they did during development of beta 1.3.
+* Type: `Boolean`
+* Default value: `false`
+* Allowed options: `true`, `false`
+* Categories: [`RETRO`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#retro), [`DOORMAT`](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Categories#doormat)
 ***
 
 ### softInversion
