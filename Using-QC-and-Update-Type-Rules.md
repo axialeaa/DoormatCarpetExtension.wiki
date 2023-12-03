@@ -1,4 +1,4 @@
-<strong>Doormat</strong> is admittedly rather bloated with [quasiConnectivity](Categories#qc) and [updateType](Categories#update) rules, but these are really the things that allow redstone players to get their hands dirty with the concept of configuration. In case you're looking to get your hands dirty but can't seem to pull away from the faucet, let me explain what these rules do and how they work.
+<strong>Doormat</strong> is admittedly rather bloated with [quasiConnectivity](Categories#qc) and [updateType](Categories#update_type) rules, but these are really the things that allow redstone players to get their hands dirty with the concept of configuration. In case you're looking to get your hands dirty but can't seem to pull away from the faucet, let me explain what these rules do and how they work.
 ***
 
 ### Block Updates and Budding
