@@ -3,13 +3,13 @@ These settings can be enabled client-side, without needing <strong>Doormat</stro
 ***
 
 ### Enchantments
-Enabling [compactEnchantTooltips](https://github.com/axialeaa/DoormatCarpetExtension/wiki/All-Current-Settings#compactEnchantTooltips) compacts all item enchantments to one line by listing them as a cycling carousel. The carousel wraps back around to the top when it gets to the end, and it updates once every second.
+Enabling [compactEnchantTooltips](All-Current-Settings#compactEnchantTooltips) compacts all item enchantments to one line by listing them as a cycling carousel. The carousel wraps back around to the top when it gets to the end, and it updates once every second.
 
 If this would be jarring for you, you may feel like leaving it disabled. However, it would have pride of place in a large mining project where you know the enchantments you have on your 60 diamond pickaxes, and don't like the long list that flashes up when you hover over them!
 ***
 
 ### Armor Trims
-Setting [compactTrimTooltips](https://github.com/axialeaa/DoormatCarpetExtension/wiki/All-Current-Settings#compactTrimTooltips) to `true` compacts armor trim information to one line by removing the `Upgrade:` text at the top, and conjoining the pattern and material info which usually spans two lines:
+Setting [compactTrimTooltips](All-Current-Settings#compactTrimTooltips) to `true` compacts armor trim information to one line by removing the `Upgrade:` text at the top, and conjoining the pattern and material info which usually spans two lines:
 
 ```diff
 + Amethyst Coast Armor Trim
@@ -29,7 +29,7 @@ If you want an even more compact appearance, you can set the rule to `only_patte
 ***
 
 ### Smithing Templates
-Enabling [compactTemplateTooltips](https://github.com/axialeaa/DoormatCarpetExtension/wiki/All-Current-Settings#compactTemplateTooltips) removes the unnecessary extra lines after the template's type:
+Enabling [compactTemplateTooltips](All-Current-Settings#compactTemplateTooltips) removes the unnecessary extra lines after the template's type:
 
 ```diff
 Coast Armor Trim
@@ -44,7 +44,7 @@ All of this information is provided in the smithing table itself, so there's no 
 ***
 
 ### Decorated Pots
-Setting [compactPotTooltips](https://github.com/axialeaa/DoormatCarpetExtension/wiki/All-Current-Settings#compactTrimTooltips) to `true` compacts the sherd information by collecting like sherds together and tracking the quantities:
+Setting [compactPotTooltips](All-Current-Settings#compactTrimTooltips) to `true` compacts the sherd information by collecting like sherds together and tracking the quantities:
 
 ```diff
 + Heart x2
