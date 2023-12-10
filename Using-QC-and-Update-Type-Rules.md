@@ -1,4 +1,4 @@
-<strong>Doormat</strong> is admittedly rather bloated with [quasiConnectivity](Categories#qc) and [updateType](Categories#update_type) rules, but these are really the things that allow redstone players to get their hands dirty with the concept of configuration. In case you're also looking to get your hands dirty but can't seem to pull away from the faucet, let me explain what these rules do and how they work.
+<strong>Doormat</strong> is admittedly rather bloated with quasi-connectivity and update type functionality, but these are really the things that allow redstone players to get their hands dirty with the concept of configuration. In case you're also looking to get your hands dirty but can't seem to pull away from the faucet, let me explain what these rules do and how they work.
 ***
 
 ### Block Updates and Budding
@@ -41,8 +41,8 @@ Consider that a note block doesn't need to audibly play a sound in order to give
 ***
 
 ### Customizing the Rules
-Quasi-connectivity can be turned on or off for each component using the settings in <strong>Doormat</strong>, and the default rule functionality always matches vanilla behavior.
+Quasi-connectivity can be turned on or off for each component using the [/quasiconnectivity](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Commands#/quasiConnectivity) command, enabled via commandQC. The default rule functionality always matches vanilla behavior.
 
-The types of updates given off by components like note blocks when changing state can also be configured, and the rules accept `neither`, `block`, `shape` or `both`. `both` is the vanilla behavior of note blocks, rails, pistons, TNT, bells and copper bulbs; all others are `shape`.
+The types of updates given off by components like note blocks when changing state can be configured with the [/updatetype](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Commands#/updatetype) command which accepts `neither`, `block`, `shape` or `both`. `both` is the vanilla behavior of note blocks, rails, pistons, TNT, bells and copper bulbs; all others are `shape`.
 
 Using this information, feel free to mess around with the updateType and quasiConnecting rules, alongside interesting delays that components like lamps have. I've designed them to work in tandem with vanilla Carpet's [quasiConnectivity](https://github.com/gnembon/fabric-carpet/wiki/Current-Available-Settings#quasiconnectivity) setting, allowing you to tweak the range at which components can be quasi-connected to a power source. I hope you have fun, and please remember to report bugs to me via the [Github issues page](https://github.com/axialeaa/DoormatCarpetExtension/issues).
