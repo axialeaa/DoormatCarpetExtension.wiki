@@ -1,8 +1,8 @@
-[renewableCobwebs](All-Current-Settings#renewableCobwebs) is one of the more complex and fleshed-out features in <strong>Doormat</strong>, and the mechanics behind it are rather convoluted. For good reason, I might add--this implementation feels rather pure and faithful to Minecraft's own goals. I've dedicated this page to diving into these mechanics without fear of making the [settings page](All-Current-Settings) too long!
+`renewableCobwebs` is one of the more complex and fleshed-out features in <strong>Doormat</strong>, and the mechanics behind it are rather convoluted. For good reason, I might add--this implementation feels rather pure and faithful to Minecraft's own goals. I've dedicated this page to diving into these mechanics without fear of making the [settings page](All-Current-Settings) too long!
 ***
 
 ### Spawn Cycles and Spawn Ranges
-The most essential element of farming cobwebs is the monster spawner from where they originated. When a player is within 16 blocks of the spawner, they will attempt to spawn up to 4 mobs of their contained type every 10 to 40 seconds. Crucially, spawners will fail all spawn attempts when there are too many mobs within the spawn range.
+The most essential element of farming cobwebs is the monster spawner from where they originated. When a player is within 16 blocks of the spawner, it will attempt to spawn up to 4 mobs of its contained type every 10 to 40 seconds. Crucially, the spawner will fail all spawn attempts when there are too many mobs within the spawn range.
 
 Cobwebs may generate inside this spawn range each spawn cycle when the mob inside the cage (and therefore being spawned) is a cave spider.
 
@@ -14,9 +14,9 @@ Cobwebs may generate inside this spawn range each spawn cycle when the mob insid
 When cobwebs attempt to generate, Doormat's code will first check in all 6 directions of the block position for "supporting faces". This just means a full, squared-meter block face adjacent to the block position, as exemplified in the image below.
 
 ![](https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/17d48030-8630-4e93-a8c7-9f146de032a8)
-> An example of a valid spot for cobweb generation.
+> An example of a valid cobweb generation spot.
 
-If the code finds at least 2 supporting faces, it will pick a random number between 0 exclusive and the number of supporting faces + 128 inclusive. If this number is larger than 128, the cobweb will be placed.
+If the code finds at least 2 supporting faces, it will pick a random number between 0 exc. and the number of supporting faces + 128 inc. If this random number is larger than 128, the cobweb will be placed.
 ***
 
 ### Trial Spawners
