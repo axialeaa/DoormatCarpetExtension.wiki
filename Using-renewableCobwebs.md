@@ -20,7 +20,7 @@ If the code finds at least 2 supporting faces, it will pick a random number betw
 ***
 
 ### Trial Spawners
-Starting from 1.20.3, Doormat also supports the new trial spawners in the renewableCobwebs rule. Due to the nature of trial spawners' environments, I deemed it inappropriate to copy the range check from monster spawners which would quickly clutter the room with cobwebs, impeding the trial chamber fight. Instead, they will generate in a 3x3 "ring". The supporting face logic is the same, but the chance of a cobweb generating is higher to accommodate the decrease in possible spawning locations.
+Starting from 1.20.3, Doormat also supports the new trial spawners in the `renewableCobwebs` rule. Due to the nature of trial spawners' environments, I deemed it inappropriate to copy the range check from monster spawners which would quickly clutter the room with cobwebs, impeding the trial chamber fight. Instead, they will generate in a 3x3 "ring". The supporting face logic is the same, but the chance of a cobweb generating is higher to accommodate the decrease in possible spawning locations.
 
 ![](https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/8e4db1e4-8a9e-4c4c-8dc8-d25ccd5bbb97)
 > All possible cobweb generation spots around a trial spawner.
