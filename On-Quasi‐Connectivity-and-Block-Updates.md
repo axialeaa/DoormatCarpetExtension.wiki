@@ -1,4 +1,4 @@
-<strong>Doormat</strong> is admittedly rather bloated with quasi-connectivity and update type functionality, but these are really the things that allow redstone players to get their hands dirty with the concept of configuration. In case you're also looking to get your hands dirty but can't seem to pull away from the faucet, let me explain what these rules do and how they work.
+**Doormat**'s so-called Tinker Kit is the largest feature I've ever had the pleasure of writing, and it really is the thing that allows redstone players to get their hands dirty with the concept of configuration. In case you're also looking to get your hands dirty but can't seem to pull away from the faucet, let me explain what it does and how it works.
 ***
 
 ### Block Updates and Budding
@@ -9,7 +9,7 @@ Every time a block is placed, destroyed or replaced, it sends out messages calle
 
 This method is significantly more efficient than making the component itself check when it's being powered, because those checks will need to happen every game tick (1/20 of a second). Otherwise, how would it know when the lever is flicked? It could happen at any time. However, the system does lead to some rather interesting quirks. If a block’s change-of-state was supposed to be reacted to by a neighboring block but failed to give the update, the neighboring block is unstable and won’t react to the change until it’s given a new update. In this state, the block update can come from something totally unrelated: leaves decaying, a block breaking or a note block playing.
 
-You can get a redstone component in this state by pointing redstone dust into it as shown, and redirecting it to the side with a button. Redstone dust being redirected doesn't give block updates, leaving the lamp in an unstable, "<span title="BUD - Block Update Detector"><u>budded</u></span>" state.
+You can get a redstone component in this state by pointing redstone dust into it as shown, and redirecting it to the side with a button. Redstone dust being redirected doesn't give block updates, leaving the lamp in an unstable, "<abbr title="BUD: Block Update Detector">budded</abbr>" state.
 
 ![](https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/f0a39c2b-fbed-4e86-b0f6-be8dde7741aa)
 > A budded redstone lamp.
@@ -30,7 +30,7 @@ When Mojang first added droppers, dispensers and pistons into the game, they mis
 ![](https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/4a2b8247-f49b-4a02-95ab-e3674ff2ac4c)
 > A piston receiving quasi-power.
 
-Interestingly, quasi-connectivity is an easy way to get these droppers, dispensers and pistons into a budded state. Bar a few exceptions, block changes only send block updates to the 6 adjacent blocks around them. A redstone source that is quasi-connected to a component is simply too far away to update the component beneath it.
+Interestingly, quasi-connectivity is an easy way to get droppers, dispensers and pistons into a budded state. Bar a few exceptions, block changes only send block updates to the 6 adjacent blocks around them. A redstone source that is quasi-connected to a component is simply too far away to update the component beneath it.
 
 Like with any budded state, this can be resolved by giving it another block update via a note block for example. Remember that shape updates cannot be used to resolve budded components.
 
@@ -40,9 +40,7 @@ Like with any budded state, this can be resolved by giving it another block upda
 Consider that a note block doesn't need to audibly play a sound in order to give the block update. The thing that causes the update is actually the `powered` state changing, which happens regardless of whether the sound is muffled.
 ***
 
-### Customizing the Rules
-Quasi-connectivity can be turned on or off for each component using the [/quasiconnectivity](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Commands#/quasiConnectivity) command, enabled via commandQC. The default rule functionality always matches vanilla behavior.
+### The Tinker Kit
+The Tinker Kit is the name given to the dynamic duo of **Doormat**'s commands that give you the ability to configure the behaviors of redstone components: /quasiconnectivity and /updatetype.
 
-The types of updates given off by components like note blocks when changing state can be configured with the [/updatetype](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Commands#/updatetype) command which accepts `neither`, `block`, `shape` or `both`. `both` is the vanilla behavior of note blocks, rails, pistons, TNT, bells and copper bulbs; all others are `shape`.
-
-Using this information, feel free to mess around with the updateType and quasiConnecting rules, alongside interesting delays that components like lamps have. I've designed them to work in tandem with vanilla Carpet's [quasiConnectivity](https://github.com/gnembon/fabric-carpet/wiki/Current-Available-Settings#quasiconnectivity) setting, allowing you to tweak the range at which components can be quasi-connected to a power source. I hope you have fun, and please remember to report bugs to me via the [Github issues page](https://github.com/axialeaa/DoormatCarpetExtension/issues).
+The range at which quasi-connectivity works for each component can be tweaked using the [/quasiconnectivity](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Commands#/quasiconnectivity) command, enabled via commandQC. Setting a value to 1 is equivalent to "toggling it on" in the vanilla sense, but higher values can be entered for.. well.. insanity. Especially when pairing it with [/updatetype](https://github.com/axialeaa/DoormatCarpetExtension/wiki/Commands#/updatetype) command which modifies the types of updates redstone components emit when changing states. Remember to report bugs to me via the [Github issues page](https://github.com/axialeaa/DoormatCarpetExtension/issues).
