@@ -30,8 +30,8 @@ copperBulbOxidationSignal | Comparators reading from copper bulbs output a signa
 crafterSignalLerping | Comparators output a signal strength from 1 to 15 instead of 1 to 9 when reading from crafters. | `Boolean` | `false` | `true`, `false` | N/A | [`TINKERING`], [`DOORMAT`]
 cryingObsidianPortalFrames | Crying obsidian can be used in the frames of nether portals. | `Boolean` | `false` | `true`, `false` | N/A | `FEATURE`, [`DOORMAT`]
 deepslateDungeons | Dungeons that generate below y = 0 will be made of cobbled deepslate instead of cobblestone. | `Boolean` | `false` | `true`, `false` | N/A | `FEATURE`, [`DOORMAT`] | This will not affect previously-generated chunks, so if you intend to feature this modification on a long-term survival world, it's best to enable the setting right away.
-disableBedTooFarWarning | Allows players to sleep when they are more than 3 blocks away from the bed. | `Boolean` | `false` | `true`, `false` | N/A | `SURVIVAL`, [`DOORMAT`]
-disableBedUnsafeWarning | Allows players to sleep when there are nearby monsters. | `Boolean` | `false` | `true`, `false` | N/A | `SURVIVAL`, [`DOORMAT`]
+disableBedTooFarWarning | Allows players to sleep when they are more than 3 blocks away from the bed. | `Boolean` | `false` | `true`, `false` | N/A | `CREATIVE`, `SURVIVAL`, [`DOORMAT`]
+disableBedUnsafeWarning | Allows players to sleep when there are nearby monsters. | `Boolean` | `false` | `true`, `false` | N/A | `CREATIVE`, `SURVIVAL`, [`DOORMAT`]
 disableDragonEggTeleportation | Disables dragon eggs teleporting when clicking on them. | `Boolean` | `false` | `true`, `false` | N/A | `CREATIVE`, [`DOORMAT`]
 disableEndGatewayCrossing | Disables travelling through end gateways. | `Boolean` | `false` | `true`, `false` | N/A | `CREATIVE`, [`DOORMAT`]
 disableEndPortalCrossing | Disables travelling through end portals. | `Boolean` | `false` | `true`, `false` | N/A | `CREATIVE`, [`DOORMAT`]
