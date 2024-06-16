@@ -1,4 +1,4 @@
-Though simple in principle, [peacefulMonsterSpawning](All-Current-Settings#peacefulMonsterSpawning) is, by far, the most complicated rule I've added to <strong>Doormat</strong> so far. It modifies a total of 18 classes, just to bypass instances of `getDifficulty() != Difficulty.PEACEFUL` all throughout the game! For this reason, I've dedicated this page to breaking up the functionality of each enumerator option so you can streamline your peaceful playthrough!
+Though simple in principle, [peacefulMonsterSpawning](All-Current-Settings#peacefulMonsterSpawning) is, by far, the most complicated rule I've added to <strong>Doormat</strong> so far. It modifies a total of 19 classes, just to bypass instances of `getDifficulty() != Difficulty.PEACEFUL` all throughout the game! For this reason, I've dedicated this page to breaking up the functionality of each enumerator option so you can streamline your peaceful playthrough!
 ***
 
 ### Enum Options
