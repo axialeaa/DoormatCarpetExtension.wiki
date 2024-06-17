@@ -12,7 +12,7 @@ These are all custom commands currently available in **Doormat**. They can all b
 * `/quasiconnectivity file load` - Loads all quasi-connectivity and update type values from the config file. (debug mode only)
 * `/quasiconnectivity file update` - Updates the config file with any new quasi-connectivity or update type value modifications. (debug mode only)
 
-This command is enabled via commandQC, and gives you the ability to tweak the range at which certain redstone components can receive quasi-power. By default, `minecraft:dispenser`, `minecraft:dropper`, `minecraft:piston` and `minecraft:sticky_piston` are set to 1, where all others are 0. `value` accepts any non-negative integer (the suggested inputs for `value` will always be 0 and whatever [quasiConnectivity] is set to), while `component` accepts any block identifier. With **Doormat**, this is the only place where [quasiConnectivity] is used; all previous functionality is overwritten by this command.
+This command is enabled via commandQC, and gives you the ability to tweak the range at which certain redstone components can receive quasi-power. By default, `minecraft:dispenser`, `minecraft:dropper`, `minecraft:piston` and `minecraft:sticky_piston` are set to 1, where all others are 0. `value` accepts any non-negative integer, while `component` accepts any block identifier.
 ***
 
 ### /randomtick
