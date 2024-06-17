@@ -1,15 +1,68 @@
-<strong>Doormat</strong> contains 4 settings to compress the visual appearances of certain hefty-looking item tooltips in the game. 
-These settings can be enabled client-side, without needing <strong>Doormat</strong> installed on the server.
+**Doormat** contains 5 settings to compress the visual appearances of certain hefty-looking item tooltips in the game. These settings can be enabled client-side, without needing **Doormat** installed on the server.
 ***
 
 ### Enchantments
-Enabling [compactEnchantTooltips](All-Current-Settings#compactEnchantTooltips) compacts all item enchantments to one line by listing them as a cycling carousel. The carousel wraps back around to the top when it gets to the end, and it updates once every second.
+Setting `compactEnchantTooltips` to `true` compacts all item enchantments to one line by listing them as a cycling carousel, the index of which is added at the beginning of the line. The carousel wraps back around to the top when it gets to the end, and it updates once every second:
 
-If this would be jarring for you, you may feel like leaving it disabled. However, it would have pride of place in a large mining project where you know the enchantments you have on your 60 diamond pickaxes, and don't like the long list that flashes up when you hover over them!
+```diff
++ 5/8: Unbreaking III
+- Mending
+- Depth Strider III
+- Soul Speed III
+- Thorns III
+- Unbreaking III
+- Feather Falling IV
+- Curse of Binding
+- Protection IV
+```
+
+If you would prefer to have something a little more visually-appealing, you can also set the rule to `bar`, which doesn't affect the enchantment line. Instead it adds a progress bar underneath, like this:
+
+```diff
++ Unbreaking III
++ □□□□■□□□ (5/8)
+- Mending
+- Depth Strider III
+- Soul Speed III
+- Thorns III
+- Unbreaking III
+- Feather Falling IV
+- Curse of Binding
+- Protection IV
+```
+
+The dots in the progress bar are colored to show you whether the enchantment at that position is positive or cursed. It would certainly have pride of place in a large mining project where you know the enchantments you have on your 60 diamond pickaxes, and don't like the long list that flashes up when you hover over them!
+***
+
+### Banners
+`compactBannerTooltips` allows you to enable a cycling carousel for banners! This works in exactly the same way as `compactEnchantTooltips` so I needn't explain this too much, but here are some examples:
+
+```diff
++ 3/6: White Bordure Indented
+- White Chevron
+- Purple Paly
+- White Bordure Indented
+- Yellow Pale
+- White Bordure
+- Purple Roundel
+```
+`true`
+
+```diff
++ White Bordure Indented
++ □□■□□□ (3/6)
+- White Chevron
+- Purple Paly
+- White Bordure Indented
+- Yellow Pale
+- White Bordure
+- Purple Roundel
+```
+`bar`
 ***
 
 ### Armor Trims
-Setting [compactTrimTooltips](All-Current-Settings#compactTrimTooltips) to `true` compacts armor trim information to one line by removing the `Upgrade:` text at the top, and conjoining the pattern and material info which usually spans two lines:
+Setting `compactTrimTooltips` to `true` compacts armor trim information to one line by removing the `Upgrade:` text at the top, and conjoining the pattern and material info which usually spans two lines:
 
 ```diff
 + Amethyst Coast Armor Trim
@@ -29,7 +82,7 @@ If you want an even more compact appearance, you can set the rule to `only_patte
 ***
 
 ### Smithing Templates
-Enabling [compactTemplateTooltips](All-Current-Settings#compactTemplateTooltips) removes the unnecessary extra lines after the template's type:
+Enabling `compactTemplateTooltips` removes the unnecessary extra lines after the template's type:
 
 ```diff
 Coast Armor Trim
