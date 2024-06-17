@@ -59,6 +59,8 @@ The dots in the progress bar are colored to show you whether the enchantment at 
 - Purple Roundel
 ```
 `bar`
+
+The banner pattern used here is from user Brobec on planetminecraft: https://www.planetminecraft.com/banner/purple-octopus-435065/!
 ***
 
 ### Armor Trims
