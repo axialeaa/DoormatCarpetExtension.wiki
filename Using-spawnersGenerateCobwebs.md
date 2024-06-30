@@ -11,7 +11,7 @@ Cobwebs may generate inside this spawn range each spawn cycle when the mob insid
 ***
 
 ### Supporting Faces
-When cobwebs attempt to generate, Doormat's code will first check in all 6 directions of the block position for "supporting faces". This just means a full, squared-meter block face adjacent to the block position, as exemplified in the image below.
+When cobwebs attempt to generate, **Doormat**'s code will first check in all 6 directions of the block position for "supporting faces". This just means a full, squared-meter block face adjacent to the block position, as exemplified in the image below.
 
 ![](https://github.com/axialeaa/DoormatCarpetExtension/assets/116074698/17d48030-8630-4e93-a8c7-9f146de032a8)
 > An example of a valid cobweb generation spot.
