@@ -60,7 +60,7 @@ The dots in the progress bar are colored to show you whether the enchantment at 
 ```
 `bar`
 
-The banner pattern used here is from user Brobec on planetminecraft: https://www.planetminecraft.com/banner/purple-octopus-435065/!
+The banner pattern used here is from user Brobec on [planetminecraft][banner]!
 ***
 
 ### Armor Trims
@@ -99,7 +99,7 @@ All of this information is provided in the smithing table itself, so there's no 
 ***
 
 ### Decorated Pots
-Setting [compactPotTooltips](All-Current-Settings#compactTrimTooltips) to `true` compacts the sherd information by collecting like sherds together and tracking the quantities:
+Setting `compactPotTooltips` to `true` compacts the sherd information by collecting like sherds together and tracking the quantities:
 
 ```diff
 + Heart x2
@@ -121,3 +121,5 @@ If you think listing blank sides is too obvious, you can set the rule to `ignore
 - Brick
 - Heart Pottery Sherd
 ```
+
+[banner]: https://www.planetminecraft.com/banner/purple-octopus-435065/
