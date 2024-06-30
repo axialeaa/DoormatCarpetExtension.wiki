@@ -38,6 +38,7 @@ The dots in the progress bar are colored to show you whether the enchantment at 
 `compactBannerTooltips` allows you to enable a cycling carousel for banners! This works in exactly the same way as `compactEnchantTooltips` so I needn't explain this too much, but here are some examples:
 
 ```diff
+true:
 + 3/6: White Bordure Indented
 - White Chevron
 - Purple Paly
@@ -45,10 +46,8 @@ The dots in the progress bar are colored to show you whether the enchantment at 
 - Yellow Pale
 - White Bordure
 - Purple Roundel
-```
-`true`
 
-```diff
+bar:
 + White Bordure Indented
 + □□■□□□ (3/6)
 - White Chevron
@@ -58,7 +57,6 @@ The dots in the progress bar are colored to show you whether the enchantment at 
 - White Bordure
 - Purple Roundel
 ```
-`bar`
 
 The banner pattern used here is from user Brobec on [planetminecraft][banner]!
 ***
