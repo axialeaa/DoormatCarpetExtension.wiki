@@ -5,7 +5,7 @@ Though simple in principle, `peacefulMonsterSpawning` is, by far, the most compl
 After typing in `/carpet peacefulMonsterSpawning`, you can append any of the 5 enum options: `false`, `true`, `below_surface`, `below_sea` or `unnatural`. False retains vanilla behavior, whereas true extends easy mode behavior to peaceful as well.
 ***
 
-### `BELOW_SURFACE` and Heightmaps
+### Below Surface and Heightmaps
 Heightmaps are in-game methods to store the highest block on an x and z coordinate, based on certain parameters:
 * `WORLD_SURFACE` looks for the highest non-air block.
 * `OCEAN_FLOOR` is the same as world surface but ignores blocks without a collision box, consequently ignoring liquids.
@@ -20,11 +20,11 @@ Choosing `below_surface` makes sure all monsters spawn beneath the `MOTION_BLOCK
 Due to the no leaves specification, they will not spawn in forests.
 ***
 
-### `BELOW_SEA` and the Sea Level
+### Below Sea and the Sea Level
 In vanilla Minecraft, the sea level is at y = 63. Choosing `below_sea` makes sure all monsters spawn beneath this y value, restricting them to primarily totally underground areas, with the exception of drowned zombies and anything spawned via structures, spawners or player instigation.
 ***
 
-### `UNNATURAL` and Spawn Types
+### Unnatural and Spawn Types
 Spawn types are in-game fields to control the ways in which mobs may spawn into the world, distinguishing spawn eggs from breeding, for example:
 * `NATURAL` is the most common spawn type, and is the type used by raiders, phantoms, cats in villages and anything that spawns from the r128 sphere around the player.
 * `CHUNK_GENERATION` is for mobs that generate as part of the world itself, so that it doesn't feel underpopulated when you start up.
