@@ -1,16 +1,34 @@
 These are all custom commands currently available in **Doormat**. They can all be configured using their counterpart rules under `/carpet`, but are usually enabled by default.
 ***
 
-### /quasiconnectivity
+### /delay
+```
+├── list → Finds and displays all delay values.
+├── get
+│   └── <block> → Finds and displays the delay value assigned to <block>.
+├── set
+│   └── <value>
+│       ├── all → Sets all delay values to <value>.
+│       └── <block> → Sets the <block>'s delay value to <value>.
+└── reset
+    ├── all → Resets all delay values to default.
+    └── <block> → Resets the <block>'s delay value to default.
+```
+***
 
-* `/quasiconnectivity list` - Finds and displays all quasi-connectivity values.
-* `/quasiconnectivity get <component>` - Finds and displays the `component`'s quasi-connectivity value.
-* `/quasiconnectivity set <value> all` - Sets all quasi-connectivity values to `value`.
-* `/quasiconnectivity set <value> <component>` - Sets the `component`'s quasi-connectivity value to `value`.
-* `/quasiconnectivity reset all` - Resets all quasi-connectivity values to default.
-* `/quasiconnectivity reset <component>` - Resets the `component`'s quasi-connectivity value to default.
-* `/quasiconnectivity file load` - Loads all quasi-connectivity and update type values from the config file. (debug mode only)
-* `/quasiconnectivity file update` - Updates the config file with any new quasi-connectivity or update type value modifications. (debug mode only)
+### /quasiconnectivity
+```
+├── list → Finds and displays all quasiconnectivity values.
+├── get
+│   └── <block> → Finds and displays the quasiconnectivity value assigned to <block>.
+├── set
+│   └── <value>
+│       ├── all → Sets all quasiconnectivity values to <value>.
+│       └── <block> → Sets the <block>'s quasiconnectivity value to <value>.
+└── reset
+    ├── all → Resets all quasiconnectivity values to default.
+    └── <block> → Resets the <block>'s quasiconnectivity value to default.
+```
 
 This command is enabled via commandQC, and gives you the ability to tweak the range at which certain redstone components can receive quasi-power. By default, `minecraft:dispenser`, `minecraft:dropper`, `minecraft:piston` and `minecraft:sticky_piston` are set to 1, where all others are 0. `value` accepts any non-negative integer, while `component` accepts any block identifier.
 ***
@@ -25,16 +43,35 @@ Enabled via commandRandomTick, this command allows you to forcibly send the spec
 ***
 
 ### /updatetype
+```
+├── list → Finds and displays all updatetype values.
+├── get
+│   └── <block> → Finds and displays the updatetype value assigned to <block>.
+├── set
+│   └── <value>
+│       ├── all → Sets all updatetype values to <value>.
+│       └── <block> → Sets the <block>'s updatetype value to <value>.
+└── reset
+    ├── all → Resets all updatetype values to default.
+    └── <block> → Resets the <block>'s updatetype value to default.
+```
 
-* `/updatetype list` - Finds and displays all update type values.
-* `/updatetype get <component>` - Finds and displays the `component`'s update type value.
-* `/updatetype set <value> all` - Sets all quasi-connectivity values to `value`.
-* `/updatetype set <value> <component>` - Sets the `component`'s update type value to `value`.
-* `/updatetype reset all` - Resets all quasi-connectivity values to default.
-* `/updatetype reset <component>` - Resets the `component`'s update type value to default.
-* `/updatetype file load` - Loads all quasi-connectivity and update type values from the config file. (debug mode only)
-* `/updatetype file update` - Updates the config file with any new quasi-connectivity or update type value modifications. (debug mode only)
+Similarly to /quasiconnectivity, this command allows you to modify the behaviors of certain redstone components. Differently though, is that this controls the types of updates these components emit when changing state. `<value>` accepts `neither`, `shape`, `block` or `both`, while `<component>` accepts any block identifier.
+***
 
-Similarly to /quasiconnectivity, this command allows you to modify the behaviors of certain redstone components. Differently though, is that this controls the types of updates these components emit when changing state. `value` accepts `neither`, `shape`, `block` or `both`, while `component` accepts any block identifier.
+### /tickpriority
+```
+├── list → Finds and displays all tickpriority values.
+├── get
+│   └── <block> → Finds and displays the tickpriority value assigned to <block>.
+├── set
+│   └── <value>
+│       ├── all → Sets all tickpriority values to <value>.
+│       └── <block> → Sets the <block>'s tickpriority value to <value>.
+└── reset
+    ├── all → Resets all tickpriority values to default.
+    └── <block> → Resets the <block>'s tickpriority value to default.
+```
+***
 
 [quasiConnectivity]: https://github.com/gnembon/fabric-carpet/wiki/Current-Available-Settings#quasiconnectivity
